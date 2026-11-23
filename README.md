@@ -51,6 +51,17 @@ Six entry points, in reading order. Each one runs offline with no API key; each 
 | 5 | [`rubric-support-qa`](https://github.com/aidless/rubric-support-qa) | The criteria: is the rubric right before anyone scores with it? |
 | 6 | [`mcp-guard`](https://github.com/aidless/mcp-guard) | The tool surface: offline MCP definition-poisoning scan |
 
+## Judgment toolkit — four repos, one set
+
+Four independently installable repos that turn judgment criteria from comments into **exit codes that can go red**. They grew out of the same real work: 63 rounds of line-by-line annotation over 5,334 collected items. Each is offline, CI-green, tagged `v0.1.0`, and cross-references the other three; the full index is [JUDGMENT_TOOLKIT.md](JUDGMENT_TOOLKIT.md).
+
+| Repo | Question it answers | Verifiable number |
+|---|---|---|
+| [`agent-judgment-skills`](https://github.com/aidless/agent-judgment-skills) | Where do the criteria come from? | 44 verbatim `SKILL.md`, 6 categories |
+| [`token-ruler`](https://github.com/aidless/token-ruler) | How many tokens saved, under which caliber? | char4/word/tiktoken; 8 unittest |
+| [`gate-runner`](https://github.com/aidless/gate-runner) | Does an arbitrary artifact pass a rule set? | 4 rule types + red-team selftest |
+| [`judge-pipeline`](https://github.com/aidless/judge-pipeline) | Is a judgment write-up structurally valid? | 5 assertions; tier63 sample A2/B6/C2 |
+
 ## Supporting layer
 
 - [`trace-replay`](https://github.com/aidless/trace-replay) — replays recorded agent tool-call traces offline; byte-identical reports across repeated runs (sha256 verified), `111` tests, CI green on 3.10 / 3.11 / 3.12.
