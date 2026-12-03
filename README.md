@@ -5,6 +5,7 @@
 **LLM Evaluation & Reliability.** I build two evidence-first chains: a three-layer **model-quality** pipeline — execution sandbox → verdict gate → rubric — that decides whether a model actually improved, and an **inference & deployment** chain — TTFT/throughput measurement → accelerator preflight → roofline lint → one-command triage — that decides whether the serving stack delivers what its numbers claim. In both, I publish the evidence when the tool refuses to pass. **Start with [`eval-gate`](https://github.com/aidless/eval-gate): one command (`pip install eval-verdict`), no API key, sub-second, and its frozen demo suite is benchmark-verified ([`10/10 scenarios`](https://github.com/aidless/eval-gate/blob/main/docs/BENCHMARK.md), [`v0.2.0 release`](https://github.com/aidless/eval-gate/releases/tag/v0.2.0)).**
 
 📧 [17353895263@163.com](mailto:17353895263@163.com) · China · open to relocate · available immediately
+📁 **All projects with reproduction commands:** <https://wanxiangapp.xyz/portfolio/> — 13 projects, every number bound to the JSON that produced it, and a CI check that fails when a documented number cannot be recomputed from its artifact.
 
 ## What I don't claim (read this first)
 
