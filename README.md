@@ -296,6 +296,10 @@ reproduced, this page says so instead of quoting it. No claim here is a
 peer-reviewed acceptance — every manuscript is an arXiv-style preprint or an
 in-repo manuscript, and the page states that.
 
+## How this account is run
+
+This is one portfolio, not 188 unrelated repositories. Issue forms, the PR contract, the security policy, and the support path are inherited from [`aidless/.github`](https://github.com/aidless/.github); the operating rules — intake, the 12-label vocabulary, WIP limits, review standard, and the weekly/monthly cadence — are in [`GITHUB_PLAYBOOK.md`](https://github.com/aidless/.github/blob/main/GITHUB_PLAYBOOK.md). Open work is queued in the [portfolio project](https://github.com/users/aidless/projects/1), and the bootstrap record with its known exceptions is [`aidless#10`](https://github.com/aidless/aidless/issues/10). The point is not more process; it is that the next action is obvious and every claim has a place to be checked.
+
 ## Elsewhere
 
 - [从学生项目到生产级 AI Agent](https://github.com/aidless/ai-agent-playground/blob/master/blog/from-student-to-production.md) · [English](https://github.com/aidless/ai-agent-playground/blob/master/blog/from-student-to-production-en.md)
