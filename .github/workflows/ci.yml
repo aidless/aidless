@@ -30,7 +30,7 @@ jobs:
         run: |
           set -uo pipefail
           if git ls-files '*.py' | grep -q .; then
-            python -m compileall -q .
+            python -m compileall -f -q .
           else
             echo "no Python sources tracked"
           fi
@@ -75,7 +75,7 @@ jobs:
           if ! bash -c '
             set -uo pipefail
             if git ls-files "*.py" | grep -q .; then
-              python -m compileall -q .
+              python -m compileall -f -q .
             else
               echo "no Python sources tracked"
             fi
@@ -96,7 +96,7 @@ jobs:
           if bash -c '
             set -uo pipefail
             if git ls-files "*.py" | grep -q .; then
-              python -m compileall -q .
+              python -m compileall -f -q .
             else
               echo "no Python sources tracked"
             fi
