@@ -335,3 +335,12 @@ make eval                             # 一键重跑，rc 必须为 0
 ```
 
 （上面是 `--selftest` 与变量名错误时的真实输出形态：先按 axis 定位是哪一类数据/口径坏了，再打开单条 `detail`。）
+
+## Research gates
+
+[`dsh-research-gates`](https://github.com/aidless/dsh-research-gates) — five self-checking gates from my research workflow: failure-mode scan, experiment provenance, figure traceability, append-only ledger, shared-file guard. Every gate ships a `--selftest` with injected violations that must go red before the gate is trusted:
+
+```bash
+git clone --depth 1 https://github.com/aidless/dsh-research-gates && cd dsh-research-gates
+python3 scripts/figure_trace_gate.py --selftest
+```
