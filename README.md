@@ -4,7 +4,15 @@ I build tools for evaluating language models and debugging agents. When a score 
 
 我做大模型评测和智能体可靠性工具。下面的例子可以离线复核一次模型回退，判断分数下降是否超过了可接受的范围。
 
-[Evaluation portfolio](https://wanxiangapp.xyz/portfolio/) · [AI applications](https://aidless.github.io/portfolio-site/) · [Contact](https://github.com/aidless/aidless/blob/50ab404161009051fdd92fa62e4a6d0299c412e1/README.md#currently) · [Full project archive](https://github.com/aidless/aidless/blob/50ab404161009051fdd92fa62e4a6d0299c412e1/README.md)
+[作品集 · Portfolio](https://aidless.github.io/portfolio-site/) · [Contact](https://github.com/aidless/aidless/blob/50ab404161009051fdd92fa62e4a6d0299c412e1/README.md#currently) · [Full project archive](https://github.com/aidless/aidless/blob/50ab404161009051fdd92fa62e4a6d0299c412e1/README.md)
+
+## Three offline demos · 三个离线演示
+
+| Try this | What to check |
+|---|---|
+| [eval-gate](https://github.com/aidless/eval-gate#reproduce-a-blocked-change) · 找出退步的题目 | Review the 35 answers that went from pass to fail. |
+| [mcp-guard](https://github.com/aidless/mcp-guard#只读核对两份工具清单) · 核对工具变更 | Compare two local catalogs without updating the approved copy. |
+| [agent-harness](https://github.com/aidless/agent-harness#先看一次完整的工具调用) · 复查执行过程 | Trace a one-line fix from file read to independent test run. |
 
 ## Would you ship this change?
 
@@ -17,6 +25,7 @@ git clone --depth 1 https://github.com/aidless/eval-gate.git
 cd eval-gate
 python3 -m eval_gate.cli quickstart
 python3 -m eval_gate.cli verify --run-dir eval-gate-runs/quickstart/p2_regression
+python3 -m eval_gate.changes eval-gate-runs/quickstart/p2_regression
 ```
 
 Look for `verdict=BLOCK` and `delta=-0.0729`. The four examples include a misleading pass and a change to a tool definition. These are [fixed test cases](https://github.com/aidless/eval-gate/blob/59781839456e10fba62e2b1bbb222239d5201fcf/docs/BENCHMARK.md), so they demonstrate how the gate behaves. They do not measure a live model.
