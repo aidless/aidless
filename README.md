@@ -37,3 +37,5 @@ Look for `verdict=BLOCK` and `delta=-0.0729`. The four examples include a mislea
 [Execution isolation](https://github.com/aidless/eval-sandbox) · [Rubric quality](https://github.com/aidless/rubric-support-qa) · [Agent evaluation notes](https://github.com/aidless/aidless/blob/master/AGENT_EVAL.md) · [Judgment toolkit](https://github.com/aidless/aidless/blob/master/JUDGMENT_TOOLKIT.md)
 
 This repository also contains a [portfolio MCP server](https://github.com/aidless/aidless/tree/master/portfolio-mcp). Its dataset is a historical snapshot. Run `make eval` from this repository to check the snapshot, or browse the [current repositories](https://github.com/aidless?tab=repositories).
+
+[Sources and limitations of the November 2026 snapshot](PROFILE-2026-11-09.md)
