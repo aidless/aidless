@@ -2,7 +2,20 @@
   "checked": "2026-11-09",
   "note": "The checker proves these phrases are still in the named files. It does not re-run upstream tests and it does not fetch GitHub.",
   "require": {
-    "README.md": [
+    "AGENT_EVAL.md": [
+      "not re-run from this repository",
+      "Test count unchecked",
+      "374 passed, 0 skipped",
+      "370 passing, 3 skipped",
+      "0.0274",
+      "0.0743",
+      "30 cases (19 poison / 11 benign)",
+      "92 passed / 1 skipped",
+      "93/93",
+      "No peer-reviewed acceptance",
+      "An arXiv id is a preprint, not an acceptance"
+    ],
+    "PROFILE-2026-11-09.md": [
       "This repository is a profile index",
       "does not itself run an evaluation pipeline",
       "execution sandbox → verdict gate → rubric",
@@ -42,18 +55,8 @@
       "STATUS: WORK-IN-PROGRESS — not A yet",
       "does not include `eval-sandbox`, `eval-gate`, `rubric-support-qa`, or `trace-replay`"
     ],
-    "AGENT_EVAL.md": [
-      "not re-run from this repository",
-      "Test count unchecked",
-      "374 passed, 0 skipped",
-      "370 passing, 3 skipped",
-      "0.0274",
-      "0.0743",
-      "30 cases (19 poison / 11 benign)",
-      "92 passed / 1 skipped",
-      "93/93",
-      "No peer-reviewed acceptance",
-      "An arXiv id is a preprint, not an acceptance"
+    "README.md": [
+      "PROFILE-2026-11-09.md"
     ]
   },
   "forbid": {
@@ -80,6 +83,21 @@
       "17 poisoned, 10 benign",
       "生产级",
       "世界领先"
+    ],
+    "PROFILE-2026-11-09.md": [
+      "371 passed",
+      "16 subtests",
+      "TMLR self-audit",
+      "pip install llmtriage",
+      "pip install arx",
+      "pip install agent-reliability",
+      "pip install agent-redteam",
+      "pip install eval-gate",
+      "生产级",
+      "世界领先",
+      "world-leading",
+      "27-case",
+      "17 poisoned"
     ]
   }
 }

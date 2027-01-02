@@ -8,7 +8,7 @@ Of the 51 paper records, 10 have an arXiv id, 39 have a Zenodo id, and 2 have ne
 An earlier "10 arXiv + 36 Zenodo" sentence does not match those files. It is withdrawn.
 
 `data/repos.json` does not include `eval-sandbox`, `eval-gate`, `rubric-support-qa`, or `trace-replay`.
-Those four are the profile's main line and are linked from the repository README. This server does not score them.
+Those four are described in the [dated profile](../PROFILE-2026-11-09.md). This server does not score them.
 
 Paper bodies were not re-checked against arXiv or Zenodo on 2026-11-09. Treat every number inside `papers.json` as unchecked against the live record.
 `status` for the ten arXiv records is `preprint`. That is not peer-reviewed acceptance.
